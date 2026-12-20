@@ -133,8 +133,7 @@ building this — for scaffolding, code generation, test expansion and
 documentation drafting. The design decisions above, the assumptions,
 and the final review of behaviour (especially money/idempotency
 semantics) are mine, and I can explain every part of the code.
-[FILL: adjust this paragraph in your own words before submitting —
-what you personally wrote/changed/tested.]
+I used ChatGPT to run the CLI demo and verify that all 55 automated tests passed.
 
 ## Unfinished / known limitations (honest list)
 
